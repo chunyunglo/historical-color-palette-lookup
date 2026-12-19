@@ -1,0 +1,169 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "query": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "query",
+        "example": "Tyrian purple"
+      },
+      "name": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "name",
+        "example": "Tyrian purple"
+      },
+      "nameNative": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "nameNative",
+        "example": null
+      },
+      "hex": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "hex",
+        "example": "#66023C"
+      },
+      "rgb": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "rgb",
+        "example": "rgb(102, 2, 60)"
+      },
+      "culture": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "culture",
+        "example": "ancient-rome"
+      },
+      "period": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "period",
+        "example": "Antiquity (Roman and Phoenician)"
+      },
+      "material": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "material",
+        "example": "Murex sea-snail dye"
+      },
+      "context": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "context",
+        "example": "Costly reddish purple reserved for emperors and senators."
+      },
+      "matchType": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "matchType",
+        "example": "name"
+      },
+      "distance": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "distance",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "query",
+          "name",
+          "nameNative",
+          "hex",
+          "rgb",
+          "culture",
+          "period",
+          "material",
+          "context",
+          "matchType",
+          "distance"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "query": {
+            "label": "query"
+          },
+          "name": {
+            "label": "name"
+          },
+          "nameNative": {
+            "label": "nameNative"
+          },
+          "hex": {
+            "label": "hex"
+          },
+          "rgb": {
+            "label": "rgb"
+          },
+          "culture": {
+            "label": "culture"
+          },
+          "period": {
+            "label": "period"
+          },
+          "material": {
+            "label": "material"
+          },
+          "context": {
+            "label": "context"
+          },
+          "matchType": {
+            "label": "matchType"
+          },
+          "distance": {
+            "label": "distance"
+          }
+        }
+      }
+    }
+  }
+}
