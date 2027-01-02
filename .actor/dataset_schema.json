@@ -1,0 +1,121 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "query": {
+        "description": "query",
+        "example": "Tyrian purple"
+      },
+      "name": {
+        "description": "name",
+        "example": "Tyrian purple"
+      },
+      "nameNative": {
+        "description": "nameNative",
+        "example": null
+      },
+      "hex": {
+        "description": "hex",
+        "example": "#66023C"
+      },
+      "rgb": {
+        "description": "rgb",
+        "example": "rgb(102, 2, 60)"
+      },
+      "culture": {
+        "description": "culture",
+        "example": "ancient-rome"
+      },
+      "period": {
+        "description": "period",
+        "example": "Antiquity (Roman and Phoenician)"
+      },
+      "material": {
+        "description": "material",
+        "example": "Murex sea-snail dye"
+      },
+      "context": {
+        "description": "context",
+        "example": "Costly reddish purple reserved for emperors and senators."
+      },
+      "matchType": {
+        "description": "matchType",
+        "example": "name"
+      },
+      "distance": {
+        "description": "distance",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "query",
+          "name",
+          "nameNative",
+          "hex",
+          "rgb",
+          "culture",
+          "period",
+          "material",
+          "context",
+          "matchType",
+          "distance"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "query": {
+            "label": "query"
+          },
+          "name": {
+            "label": "name"
+          },
+          "nameNative": {
+            "label": "nameNative"
+          },
+          "hex": {
+            "label": "hex"
+          },
+          "rgb": {
+            "label": "rgb"
+          },
+          "culture": {
+            "label": "culture"
+          },
+          "period": {
+            "label": "period"
+          },
+          "material": {
+            "label": "material"
+          },
+          "context": {
+            "label": "context"
+          },
+          "matchType": {
+            "label": "matchType"
+          },
+          "distance": {
+            "label": "distance"
+          }
+        }
+      }
+    }
+  }
+}

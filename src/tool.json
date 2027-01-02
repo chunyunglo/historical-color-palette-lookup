@@ -1,0 +1,48 @@
+{
+  "name": "historical-color-palette-lookup",
+  "description": "Look up historical colour names, hex codes and context for Roman, Japanese, Viking, Regency, Victorian, Islamic and other periods. Search by name, keyword or nearest hex.",
+  "pricing": {
+    "event": "lookup",
+    "title": "Colour lookup",
+    "usd": 0.002,
+    "per": "run"
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "title": "Query",
+        "type": "string",
+        "description": "A colour name or keyword (e.g. 'Tyrian purple', 'indigo', 'roman'), a hex code starting with # (#RRGGBB or #RGB) to find the nearest historical colours, or * to list every colour in the chosen culture. Max 100 characters."
+      },
+      "culture": {
+        "title": "Culture or period",
+        "type": "string",
+        "enum": [
+          "any",
+          "japan",
+          "ancient-rome",
+          "ancient-egypt",
+          "norse-viking",
+          "medieval-byzantine",
+          "georgian-regency",
+          "victorian",
+          "islamic"
+        ],
+        "default": "any",
+        "description": "Restrict results to one culture or period. Use any to search the whole archive."
+      },
+      "limit": {
+        "title": "Max results",
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 5,
+        "description": "Maximum number of colours to return, from 1 to 50."
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

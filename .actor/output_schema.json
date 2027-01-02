@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Historical Color Palette Lookup",
+  "description": "Look up historical colour names, hex codes and context for Roman, Japanese, Viking, Regency, Victorian, Islamic and other periods. Search by name, keyword or nearest hex.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
